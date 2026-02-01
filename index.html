@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h2>Calculator</h2>
+
+    <input type="tex" id="num1" placeholder="Enter first number" />
+    <input type="text" id="num2" placeholder="Enter second number" />
+
+    <div class="buttons">
+      <button data-op="+">+</button>
+      <button data-op="-">−</button>
+      <button data-op="*">×</button>
+      <button data-op="/">÷</button>
+      <button class="equal" data-op ="=">=</button>
+    </div>
+
+    <p id="result">Result: 0</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
