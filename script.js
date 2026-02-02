@@ -27,16 +27,16 @@ buttonsContainer.addEventListener('click', function (e) {
 
   switch (currentOperator) {
     case '+':
-      output = num1 + num2;
+      output = num1Val + num2Val;
       break;
     case '-':
-      output = num1 - num2;
+      output = num1Val - num2Val;
       break;
     case '*':
-      output = num1 * num2;
+      output = num1Val * num2Val;
       break;
     case '/':
-      output = num2 !== 0 ? num1 / num2 : 'Cannot divide by 0';
+      output = num2Val !== 0 ? num1Val / num2Val : 'Cannot divide by 0';
       break;
     default:
       output = 'Select an operator';
